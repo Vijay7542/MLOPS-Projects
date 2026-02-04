@@ -1,0 +1,23 @@
+artifact_path: file:d:/MLOps Projects/Diabetes Prediction Using Classification/mlruns/1/models/m-c721a649946449949999cef3047420f0/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.5
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.9.0
+model_id: m-c721a649946449949999cef3047420f0
+model_size_bytes: 29081
+model_uuid: m-c721a649946449949999cef3047420f0
+prompts: null
+run_id: 25371b4f0caf483980db549e6b8d30dc
+utc_time_created: '2026-02-04 17:10:28.794729'
